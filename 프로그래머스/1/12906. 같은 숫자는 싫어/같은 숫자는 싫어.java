@@ -14,7 +14,6 @@ public class Solution {
             list.add(per);
             old = per;
         }
-
         
         return list.stream().mapToInt(i->i).toArray();
     }
